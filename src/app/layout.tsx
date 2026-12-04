@@ -52,7 +52,7 @@ const Layout = ({ children }: LayoutProps) => {
   };
 
   // 導航欄項目
-  const navItems = ['Home', 'Projects', 'About', 'Contact', 'Login'];
+  const navItems = ['Home', 'Projects', 'Login'];
   // 社交媒體圖標
   const socialIcons = [
     { Icon: FaGithub, href: "https://github.com/timchen0326" },
